@@ -1,0 +1,73 @@
+
+/* Seletor Universal
+*{
+    border:1px solid red;
+}
+
+Seletor de texto
+h1{
+    color:green;
+}  */
+
+/* Seletores de classe */
+.verde{
+    color:green;
+}
+
+/* 
+    A classe abaixo é aplicada somente para paragrafos
+    cujo a classe é verde
+*/
+p.verde{
+    color:green;
+}
+
+/* Seletor de ID */
+#cabecalho{
+    border:1px solid red;
+}
+
+/* 
+    Seletor de filho
+    Le-se da direita para a esquerda
+    selecione todos os links que são filhos de "li"
+*/
+li>a{
+
+    color:red;
+    text-decoration:none;
+
+}
+
+/* 
+    Seletor de descendente
+    Le-se da direita para a esquerda
+    selecione todos os links que estão dentro de
+    uma "div"
+*/
+div a{
+
+    color:green;
+
+}
+
+/* 
+    Seletor de irmão adjacente
+    Seleciona o primeiro elemento "p"
+    depois de qualquer elemento "h2"
+    (mas não outros elementos "p")
+    
+*/
+h2 + p{
+    color:blueviolet;
+}
+
+/* 
+    Seletor de irmão geral
+    Seleciona todos os elementos "h3"
+    depois de qualquer elemento "h2"
+
+*/
+h2~h3{
+    color:brown;
+}

@@ -1,0 +1,100 @@
+body{
+
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background:#f2f2f2;
+
+}
+
+#container{
+
+    border:1px solid red;
+    width:85%; /* 720px */
+    margin: 0 auto;
+    background:#fff;
+    min-width:720px;
+    max-width:960px;
+
+}
+ 
+#marca{
+
+    border:1px solid green;
+    height:200px;
+    background:#225992 url(../imagens/cabecalho2.jpg) no-repeat center;
+    text-align:center;
+    line-height:200px;
+
+}
+
+img.img-noticia{
+
+    border:1px solid red;
+    width:96%;
+    padding:2%;
+    
+}
+
+#conteudo{
+
+    /* 700px -> 100% */
+    border:1px solid yellow;
+    width:75%; /*520px - 74.28% */
+    float:right;
+
+}
+
+/* 500px -> 100% */
+#conteudo-primario{
+
+    border:1px solid purple;
+    width:63%; /*320px - 64% */
+    float:left;
+
+}
+
+/* 500px -> 100% */
+#conteudo-secundario{
+
+    border:1px solid palegreen;
+    width:34%; /*180px - 36% */
+    float:right;
+    background:#d1d1d1;
+
+}
+
+#conteudo-secundario h2,
+#conteudo-secundario p{
+
+    padding-left:20px;
+    padding-right:20px;
+
+}
+
+/* 700px -> 100% */
+#navegacao{
+
+    border:1px solid blue;
+    width:23%; /*180px - 25.71% */
+    float:left;
+    padding-top:20px;
+    padding-bottom:20px;
+    background:#d1d1d1;
+
+}
+
+#navegacao ul{
+    list-style:none;
+}
+
+#navegacao ul a{
+    text-decoration:none;
+}
+
+#rodape{
+
+    border:1px solid brown;
+    clear:both;
+    background:#c4c4c4;
+    padding:5px;
+
+}

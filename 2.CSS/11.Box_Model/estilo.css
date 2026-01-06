@@ -1,0 +1,46 @@
+/*Box Model - Modelo de Caixa*/
+
+.conteudo{
+
+    border:1px solid red;
+
+    /* 
+    padding-top:20px; Emcima
+    padding-right:20px; A direita
+    padding-bottom:20px; Embaixo
+    padding-left:20px; A esquerda
+
+    Emcima, A direita, embaixo, a esquerda
+    padding: 20px 15px 10px 5px;
+
+    20px emcima e embaixo, 5px a direita e a esquerda
+    padding: 20px 5px;
+
+    Para todos
+    padding:20px;
+    margin-top:20px; Encima
+    margin-right:20px; A direita
+    margin-bottom:20px; Embaixo
+    margin-left:20px; A Esquerda
+
+    margin:20px; Para todos
+
+    */
+  
+    width:150px;
+
+}
+
+/* noticia */ 
+
+#noticia{
+
+    background:#f9f9f9;
+    border:1px solid gray;
+    padding:10px;
+
+}
+
+h2{
+    margin:0;
+}

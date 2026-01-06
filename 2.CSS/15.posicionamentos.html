@@ -1,0 +1,113 @@
+<!doctype html>
+
+<html>
+
+    <head>
+
+        <title>Posicionamentos(static, relactive, absolute e fixed)</title>
+        <meta charset="utf-8">
+
+        <style type="text/css">
+
+            body{
+                background:#007fc7;
+            }
+
+            #container{
+
+                background:#fff;
+                width:800px;
+                margin: 10px auto;
+                padding:10px;
+                position:relative;
+
+            }
+
+            p{
+                width:300px;
+            }
+
+            .fixed{
+
+                border:1px solid red;
+                background:#f2f2f2;
+                margin:0;
+                position:fixed;
+                top:0;
+                right:0;
+
+            }
+
+            /* .absolute{
+
+                border:1px solid red;
+                background:#f2f2f2;
+                position:absolute;
+                top:80px;
+                right:80px;
+
+            } */
+
+            /* .relative{
+
+                border:1px solid red;
+                position:relative;
+                top:20px;
+                left:80px;
+                
+            } */
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <div id="container">
+
+            <h1>Posicionamentos</h1>
+
+            <p>
+                P1 - Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+                when.
+            </p>
+
+            <!-- 
+            
+                <p class="relative">
+                    P2 - Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                    Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+                    when.
+                </p>
+
+                Posicao absoluta(absolute) é calculada
+                com relação ao "container" que está o 
+                elemento. "P2" esta dentro de
+                <div id="container">
+            
+                <p class="absolute">
+                    P2 - Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                    Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+                    when.
+                </p>
+
+             -->
+
+            <p class="fixed">
+                P2 - Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+                when.
+            </p>
+
+            <p>
+                P3 - Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+                when.
+            </p>
+
+        </div>
+
+    </body>
+
+</html>
